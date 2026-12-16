@@ -1,0 +1,6 @@
+{
+  "name": "BrowserTV",
+  "description": "Arabic RTL Android TV browser for BeoutQ API 25 with D-pad virtual pointer and single WebView",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
